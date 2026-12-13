@@ -1,0 +1,12 @@
+{
+    "search_date_utc": "2026-12-04T05:07:26.636222+00:00",
+    "query_file": "data/raw/BRCA1/query.fasta",
+    "program": "blastn",
+    "database": "nt",
+    "evalue_threshold": 10,
+    "hitlist_size": 100,
+    "request_id": "H4JHDYNH014",
+    "estimated_execution_time": 30,
+    "search_status": "READY",
+    "hits_found": "yes"
+}

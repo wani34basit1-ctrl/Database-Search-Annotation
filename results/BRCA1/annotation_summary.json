@@ -1,0 +1,11 @@
+{
+    "total_hits": 20,
+    "annotated_hits": 20,
+    "unannotated_hits": 0,
+    "organisms_identified": [
+        "Homo sapiens"
+    ],
+    "genes_identified": [
+        "BRCA1"
+    ]
+}

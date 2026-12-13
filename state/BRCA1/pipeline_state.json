@@ -1,0 +1,66 @@
+{
+    "gene": "BRCA1",
+    "organism": "Homo sapiens",
+    "created_at": "2026-12-13T14:07:37.720123+00:00",
+    "updated_at": "2026-12-13T14:07:37.723274+00:00",
+    "configuration": {
+        "pipeline_version": 3,
+        "gene": "BRCA1",
+        "organism": "Homo sapiens",
+        "database": "nuccore",
+        "max_records": 20,
+        "sequence_type": "mRNA",
+        "sequence_source": "RefSeq",
+        "selection_policy": "first_matching_NM_accession",
+        "blast_program": "blastn",
+        "blast_database": "nt",
+        "expect_value": 10,
+        "hitlist_size": 100
+    },
+    "fingerprint": "665101a2e6793f83b788077a725b4d79ef1ff15a7e90969de1762c77ded58f6d",
+    "stages": {
+        "sequence_retrieval": "completed",
+        "blast": "completed",
+        "result_parser": "completed",
+        "annotation": "completed",
+        "quality_control": "completed"
+    },
+    "outputs": {
+        "sequence_retrieval": {
+            "path": "data/raw/BRCA1/query.fasta",
+            "size_bytes": 7297,
+            "sha256": "e50e286ec155944a42d98c3affcba645ed7201f64a0a4273b66f314ce921f247",
+            "recorded_at": "2026-12-13T14:07:37.721108+00:00"
+        },
+        "blast": {
+            "path": "results/BRCA1/blast_hits.csv",
+            "size_bytes": 9115,
+            "sha256": "caed21da7c9ef281b5c5eab62dea78595f8486548ec68e2d973533a08a0d3fdd",
+            "recorded_at": "2026-12-13T14:07:37.721595+00:00"
+        },
+        "result_parser": {
+            "path": "results/BRCA1/processed_blast_hits.csv",
+            "size_bytes": 10987,
+            "sha256": "7e4268bf661b4803b4468308b6b99406a135bbf59dea2f259ec958872fe1789e",
+            "recorded_at": "2026-12-13T14:07:37.722026+00:00"
+        },
+        "annotation": {
+            "path": "results/BRCA1/annotation_table.csv",
+            "size_bytes": 9840,
+            "sha256": "e62cec6f319a5a346b61a319e24df42d428fd564afc0f1406a2b4d0f77ed41f9",
+            "recorded_at": "2026-12-13T14:07:37.722459+00:00"
+        },
+        "quality_control": {
+            "path": "results/BRCA1/quality_control_report.json",
+            "size_bytes": 307,
+            "sha256": "826e95bce134da320af15f3276da6540a2359bd40698906dc7222cf368dd8c5a",
+            "recorded_at": "2026-12-13T14:07:37.722889+00:00"
+        }
+    },
+    "blast": {
+        "rid": "H4JHDYNH014",
+        "rtoe": 30,
+        "hits_found": 132,
+        "status": "ready"
+    }
+}

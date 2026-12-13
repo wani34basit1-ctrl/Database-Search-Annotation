@@ -1,0 +1,11 @@
+{
+    "query_accession": "NM_007294.4",
+    "self_matches": 1,
+    "unique_accessions": 100,
+    "duplicate_records": 32,
+    "total_annotated_records": 20,
+    "successfully_annotated": 20,
+    "missing_annotations": 0,
+    "hits_identity_above_95_percent": 124,
+    "hits_coverage_above_90_percent": 100
+}

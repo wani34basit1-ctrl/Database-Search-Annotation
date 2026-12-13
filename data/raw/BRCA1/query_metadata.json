@@ -1,0 +1,10 @@
+{
+    "gene": "BRCA1",
+    "organism": "Homo sapiens",
+    "accession": "NM_007294",
+    "description": "Homo sapiens BRCA1 DNA repair associated (BRCA1), transcript variant 1, mRNA",
+    "sequence_length": 7088,
+    "sequence_type": "mRNA",
+    "source": "NCBI RefSeq",
+    "fasta_file": "data/raw/BRCA1/query.fasta"
+}
